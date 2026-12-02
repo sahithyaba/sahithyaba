@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sahithyaba&label=Profile%20views&color=0e75b6&style=flat" alt="sahithyaba" /> </p>
 
-- 🔭 I’m currently building **Hyrenet, BaseRock, Ghostly, YT Focus Buddy**
+- 🔭 I’m currently building **BaseRock, Ghostly, YT Focus Buddy**
 
 - 🌱 I’m currently learning **AI, Full Stack Development, Deep Learning**
 
