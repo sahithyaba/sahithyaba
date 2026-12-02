@@ -13,22 +13,6 @@
 
 ---
 
-## 🧠 Domains
-
-<p>
-  <img src="https://img.shields.io/badge/Agentic_AI-7B68EE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Engineering-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HRTech-FF6B6B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RecruitmentTech-FF8C69?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/EdTech-20B2AA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FinTech-228B22?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Legacy_Modernisation-4682B4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Application_Modernisation-4169E1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Product_Engineering-9370DB?style=for-the-badge" />
-</p>
-
----
-
 ## 👩‍💻 About Me
 
 - 🤖 Working with Agentic AI, LLMs and Multi-Agent Systems.
@@ -48,6 +32,22 @@
 💼 **LinkedIn:** [linkedin.com/in/sahithyaba](https://linkedin.com/in/sahithyaba)
 
 🎤 **Sessionize:** [sessionize.com/sahithyaba](https://sessionize.com/sahithyaba)
+
+---
+
+## 🧠 Domains
+
+<p>
+  <img src="https://img.shields.io/badge/Agentic_AI-7B68EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Engineering-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HRTech-FF6B6B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RecruitmentTech-FF8C69?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EdTech-20B2AA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FinTech-228B22?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Legacy_Modernisation-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Application_Modernisation-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Product_Engineering-9370DB?style=for-the-badge" />
+</p>
 
 ---
 
