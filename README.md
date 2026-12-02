@@ -165,9 +165,6 @@ A Chrome extension designed to help users stay focused and productive while usin
   <a href="https://medium.com/@sahithya-balasubramaniam" target="_blank">
     <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
   </a>
-  <a href="mailto:sahithyabalasubramaniam@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
 </p>
 
 ---
