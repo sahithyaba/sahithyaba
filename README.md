@@ -13,6 +13,22 @@
 
 ---
 
+## 🧠 Domains
+
+<p>
+  <img src="https://img.shields.io/badge/Agentic_AI-7B68EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Engineering-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HRTech-FF6B6B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RecruitmentTech-FF8C69?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EdTech-20B2AA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FinTech-228B22?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Legacy_Modernisation-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Application_Modernisation-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Product_Engineering-9370DB?style=for-the-badge" />
+</p>
+
+---
+
 ## 👩‍💻 About Me
 
 - 🤖 Working with Agentic AI, LLMs and Multi-Agent Systems.
@@ -35,22 +51,6 @@
 
 ---
 
-## 🧠 Domains
-
-<p>
-  <img src="https://img.shields.io/badge/Agentic_AI-7B68EE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Engineering-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HRTech-FF6B6B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RecruitmentTech-FF8C69?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/EdTech-20B2AA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FinTech-228B22?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Legacy_Modernisation-4682B4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Application_Modernisation-4169E1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Product_Engineering-9370DB?style=for-the-badge" />
-</p>
-
----
-
 ## 🤖 AI & Agentic Engineering
 
 <p>
@@ -64,6 +64,7 @@
   <img src="https://img.shields.io/badge/LLMs-4169E1?style=flat-square" />
   <img src="https://img.shields.io/badge/Multi--Agent_Systems-9370DB?style=flat-square" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square" />
 </p>
 
 ## 💻 Programming Languages
@@ -164,6 +165,9 @@ A Chrome extension designed to help users stay focused and productive while usin
   </a>
   <a href="https://medium.com/@sahithya-balasubramaniam" target="_blank">
     <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+  </a>
+  <a href="mailto:sahithyabalasubramaniam@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
