@@ -64,7 +64,6 @@
   <img src="https://img.shields.io/badge/LLMs-4169E1?style=flat-square" />
   <img src="https://img.shields.io/badge/Multi--Agent_Systems-9370DB?style=flat-square" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square" />
 </p>
 
 ## 💻 Programming Languages
